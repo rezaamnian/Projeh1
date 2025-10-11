@@ -17,19 +17,19 @@ export default function Slider() {
   return (
     <div className='slider'  >
          <div className='slide' >
-            <img src={`imgprodoct/${prodoct[0]}`} alt="noimg" className='img'/>
-            <img src={`imgprodoct/${prodoct[1]}`} alt="noimg" className='img'/>
-            <img src={`imgprodoct/${prodoct[2]}`} alt="noimg" className='img'/>
+            <img src={`/imgprodoct/${prodoct[0]}`} alt="noimg" className='img'/>
+            <img src={`/imgprodoct/${prodoct[1]}`} alt="noimg" className='img'/>
+            <img src={`/imgprodoct/${prodoct[2]}`} alt="noimg" className='img'/>
          </div>
           <div className='slide1'  >
-            <img src={`imgprodoct/${prodoct[3]}`} alt="noimg" className='img'/>
-            <img src={`imgprodoct/${prodoct[4]}`} alt="noimg" className='img'/>
-           <img src={`imgprodoct/${prodoct[5]}`} alt="noimg" className='img'/>
+            <img src={`/imgprodoct/${prodoct[3]}`} alt="noimg" className='img'/>
+            <img src={`/imgprodoct/${prodoct[4]}`} alt="noimg" className='img'/>
+           <img src={`/imgprodoct/${prodoct[5]}`} alt="noimg" className='img'/>
          </div>
           <div className='slide2' >
-            <img src={`imgprodoct/${prodoct[6]}`} alt="noimg" className='img'/>
-          <img src={`imgprodoct/${prodoct[7]}`} alt="noimg" className='img'/>
-           <img src={`imgprodoct/${prodoct[8]}`} alt="noimg" className='img'/>
+            <img src={`/imgprodoct/${prodoct[6]}`} alt="noimg" className='img'/>
+          <img src={`/imgprodoct/${prodoct[7]}`} alt="noimg" className='img'/>
+           <img src={`/imgprodoct/${prodoct[8]}`} alt="noimg" className='img'/>
          </div>
            
            

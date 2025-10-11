@@ -1,0 +1,669 @@
+.imgforditails{
+    width:25vw;
+    max-width: 95%;
+    height:25vw;
+    margin: auto;
+    display: block;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.ditailediv{
+width: 90%;
+border: 2px solid rgb(202, 202, 202);
+background-color: rgb(255, 255, 255);
+margin: 20px auto;
+border-radius: 10px;
+display: flex;
+justify-content: space-between;
+background-color: rgb(255, 255, 255);
+}
+
+
+.header-prodoct-mobile{
+
+    display: none;
+}
+.imgbox1{
+ width: 30%;
+float: left;
+display: flex;
+justify-content: center;
+flex-wrap:wrap;
+align-content: flex-start;
+}
+
+.information{
+    width: 70%;
+    float: right;
+    direction: rtl;
+    margin-right: 12px;
+    overflow-wrap: break-word;
+}
+
+.headerditails{
+    font-size: 22px;
+    color: rgb(7, 128, 97);
+    width: 100%;
+    text-align: center;
+}
+
+.star{
+    color:rgb(255, 153, 0);
+    display: inline;
+}
+
+.stardiv{
+  width:25vw;
+    height: 30px;
+    display: block;
+    font-size: 20px;
+    margin:15px auto;
+}
+
+
+.likenumber{
+    float: right;
+    margin-right: 10px;
+    font-size: 14px;
+    background-color:rgb(252, 9, 9) ;
+    color: azure;
+    min-width: 45px;
+    text-align: center;
+    border-radius: 6px;
+    padding: 4px 4px;
+}
+
+.icon-like{
+    margin-left: 0px;
+    margin-right: 10px;
+    color: rgb(255, 0, 0);
+   float:right;
+    
+}
+
+.price7{
+     width:25vw;
+    height: 30px;
+    display: block;
+    font-size: 20px;
+    margin:15px auto;
+}
+
+.priceitem{
+    color: rgb(255, 147, 46);
+    font-size: 17px;
+    direction:ltr;
+    float: left;
+}
+
+.labelprice{
+    float: right;
+}
+
+
+.availible{
+     width:25vw;
+    height: 30px;
+     margin-top: 10px;
+}
+
+.labeleavailible{
+    float: right;
+}
+
+.numberavailible{
+    float: left;
+    background-color: rgb(168, 225, 225);
+    border-radius: 4px;
+    text-align: center;
+    width: 40px;
+    padding: 5px 0px;
+    direction: rtl;
+}
+
+
+.buttonbox{
+
+    width:25vw;
+    height: 50px;
+    margin-top: 40px; 
+}
+
+
+.button100{
+    width: 250px;
+    height: 40px;
+    border-radius: 5px;
+    background-color: blue;
+    margin: auto;
+    display: block;
+}
+
+.listditails{
+    margin-top: 17px;
+    font-weight: 600;
+    color: rgb(0, 0, 0);
+}
+
+
+
+.typeprodoct{
+
+    background-color: rgb(167, 237, 214);
+    text-align: center;
+    padding: 8px 30px;
+    display: inline;
+    margin-right: 100px;
+    
+    border-radius: 8px;
+
+}
+
+.headertype{
+    display: inline;
+}
+
+.divetype{
+   margin-top: 50px;
+}
+
+.w1{
+    margin-top: 50px;
+    width:90%;
+    display: flex;
+    justify-content:flex-start;
+    flex-wrap: wrap;
+    min-height: 100px;
+    gap: 10px;
+}
+
+
+.zemanatbox{
+
+ margin-top: 10px;
+
+}
+
+.zemanat{
+    padding: 8px 15px;
+  background-color: rgb(167, 237, 214);
+     border-radius: 8px;
+
+     
+}
+
+
+
+.buttonbox-mobile{
+
+display: none;
+
+}
+
+.zemanatbox li{
+    list-style-type: none;
+}
+
+@media (max-width:1000px )and (min-width:600px){
+
+.button100{
+    width: 150px;
+   
+}
+
+
+
+.ditailediv{
+
+padding-bottom: 70px;
+
+
+}
+
+.imgbox1{
+ width: 40%;
+}
+
+.information{
+    width: 60%;
+   
+}
+.imgforditails{
+    width:33vw;
+    max-width: 95%;
+    height:33vw;
+    
+}
+
+.header-prodoct-mobile{
+
+    display: none;
+}
+
+.stardiv{
+ width:33vw;
+   
+}
+
+.price7{
+    width:33vw;
+   
+}
+
+.availible{
+   width:33vw;
+   
+}
+
+.likenumber{
+    margin-right: 5px;
+    background-color:rgb(252, 9, 9) ;
+    color: azure;
+    min-width: 45px;
+    text-align: center;
+    border-radius: 6px;
+    padding: 4px 3px;
+}
+
+.icon-like{
+    margin-right: 0px;
+    
+}
+
+.buttonbox-mobile{
+    display: none;
+}
+
+
+.zemanatbox li{
+    list-style-type: none;
+}
+
+}
+
+@media (max-width:600px )and (min-width:450px){
+
+    .ditailediv{
+width: 80%;
+border: 2px solid rgb(202, 202, 202);
+background-color: rgb(255, 255, 255);
+margin: 20px auto;
+border-radius: 10px;
+display: block;
+}
+
+.imgbox1{
+
+width: 100%;
+display: block;
+margin: auto;
+float: none;
+margin-bottom: 50px;
+}
+
+.imgforditails{
+    
+    display:block;
+    width:75vw;
+    height: 75vw;
+  
+}
+.information{
+   width:75vw;
+    float:none;
+    direction: rtl;
+    overflow-wrap: break-word;
+    margin:50px auto ;
+    
+}
+
+.headerditails{
+
+    display: none;
+}
+
+.header-prodoct-mobile{
+ width:75vw;
+  min-height: 40px;
+  display: block;
+  margin: auto;
+  margin-bottom: 50px;
+ border-radius: 10px;
+ overflow-wrap: break-word;
+}
+
+.header-prodoct-mobile1{
+     color: rgb(4, 84, 42);
+     text-align: center;
+       font-size: 20px;
+}
+
+
+.stardiv{
+    width:75vw;
+    font-size: 17px;
+}
+
+
+.likenumber{
+  
+    font-size: 13px;
+  
+}
+
+.icon-like{
+     font-size: 19px;
+}
+
+.price7{
+   width:75vw;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+.priceitem{
+    font-size: 16px;
+   
+}
+
+.labelprice{
+    float: right;
+    margin-right: 15px;
+}
+
+
+.availible{
+    width:75vw;
+     font-size: 16px;
+     box-sizing: border-box;
+     margin: auto;
+     
+}
+
+.labeleavailible{
+    float: right;
+    margin-right: 15px;
+   
+}
+
+.numberavailible{
+}
+
+
+.buttonbox{
+    display: none;
+}
+
+
+.button100{
+  display: none;
+}
+
+.listditails{
+    margin-top: 17px;
+    font-weight: 600;
+    color: rgb(0, 0, 0);
+    
+}
+
+
+
+.typeprodoct{
+
+    background-color: rgb(167, 237, 214);
+    text-align: center;
+    padding: 8px 30px;
+    display: inline;
+    margin-right: 100px;
+    float: left;
+    border-radius: 8px;
+}
+
+.headertype{
+
+}
+
+.divetype{
+   margin-top: 50px;
+}
+
+.w1{
+    margin-top: 50px;
+    width:100%;
+    display: flex;
+    justify-content:flex-start;
+    flex-wrap: wrap;
+    min-height: 100px;
+    gap: 10px;
+}
+
+.zemanatbox li{
+    list-style-type: none;
+}
+.zemanatbox{
+
+ margin-top: 10px;
+}
+
+.zemanat{
+    padding: 8px 15px;
+  background-color: rgb(167, 237, 214);
+     border-radius: 8px;
+}
+
+.buttonbox-mobile{
+    width: 90%;
+    height: 40px;
+    margin-top: 45px;
+     display: block;
+}
+
+.button1000{
+    width:140px;
+    height: 34px;
+    background-color: blue;
+    display: block;
+    border-radius: 10px;
+    margin: auto;
+    
+}
+
+}
+
+@media (max-width:450px )and (min-width:50){
+
+   .ditailediv{
+width:97%;
+border: 2px solid rgb(202, 202, 202);
+background-color: rgb(255, 255, 255);
+margin: 20px auto;
+border-radius: 10px;
+display: block;
+}
+
+.imgbox1{
+
+width: 100%;
+display: block;
+margin: auto;
+float: none;
+margin-bottom: 50px;
+}
+
+.imgforditails{
+    
+    display:block;
+    width:93vw;
+    height: 93vw;
+  
+}
+.information{
+   width:93vw;
+    float:none;
+    direction: rtl;
+    overflow-wrap: break-word;
+    margin:50px auto ;
+}
+
+.headerditails{
+
+    display: none;
+}
+
+.header-prodoct-mobile{
+ width:93vw;
+  min-height: 40px;
+  display: block;
+  margin: auto;
+  margin-bottom: 50px;
+ border-radius: 10px;
+ overflow-wrap: break-word;
+}
+
+.header-prodoct-mobile1{
+     color: rgb(4, 84, 42);
+     text-align: center;
+       font-size: 20px;
+}
+
+
+.stardiv{
+     width:93vw;
+    font-size: 17px;
+}
+
+
+.likenumber{
+  
+    font-size: 13px;
+  
+}
+
+.icon-like{
+     font-size: 19px;
+}
+
+.price7{
+   width:93vw;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+.priceitem{
+    font-size: 16px;
+   
+}
+
+.labelprice{
+    float: right;
+    margin-right: 15px;
+}
+
+
+.availible{
+     width:93vw;
+     font-size: 16px;
+     box-sizing: border-box;
+     margin: auto;
+     
+}
+
+.labeleavailible{
+    float: right;
+    margin-right: 15px;
+   
+}
+
+.numberavailible{
+}
+
+
+.buttonbox{
+    display: none;
+}
+
+
+.button100{
+  display: none;
+}
+
+.listditails{
+    margin-top: 17px;
+    font-weight: 600;
+    color: rgb(0, 0, 0);
+    font-size: 14px;
+    
+}
+
+
+
+.typeprodoct{
+
+    background-color: rgb(167, 237, 214);
+    text-align: center;
+    padding: 8px 30px;
+    display: inline;
+    margin-right: 100px;
+    float: left;
+    border-radius: 8px;
+}
+
+.headertype{
+     font-size: 16px;
+
+}
+
+.divetype{
+   margin-top: 50px;
+}
+
+.w1{
+    margin-top: 50px;
+    width:100%;
+    display: flex;
+    justify-content:flex-start;
+    flex-wrap: wrap;
+    min-height: 100px;
+    gap: 0px;
+}
+
+
+.zemanatbox{
+ margin-top: 10px;
+}
+
+.zemanatbox li{
+    list-style-type: none;
+}
+
+.zemanat{
+
+    padding: 8px 15px;
+  background-color: rgb(167, 237, 214);
+     border-radius: 8px;
+}
+
+.buttonbox-mobile{
+    width: 90%;
+    height: 40px;
+    margin-top: 45px;
+    display: block;
+}
+
+.button1000{
+    width:140px;
+    height: 34px;
+    background-color: blue;
+    display: block;
+    border-radius: 10px;
+    margin: auto;
+    
+}
+
+.header-ditailes1{
+    font-size: 16px;
+}
+
+
+}

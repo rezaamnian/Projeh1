@@ -13,7 +13,10 @@ color: #585858;
 border-top: 2px solid rgb(225, 225, 225);
 }
 
-
+.list-Link{
+    text-decoration: none;
+    color: #585858;
+}
 
 .informations{
 
@@ -65,6 +68,12 @@ padding: 8px 0px;
 .icon-1{
     margin-left: 8px;
     font-size: 20px;
+   
+}
+
+.list-links{
+    text-decoration: none;
+  color: #585858;
 }
 
 .img-electronic-trust{
@@ -73,6 +82,10 @@ width:100px;
 height: 100px;
 margin-left: 20px;
 float: left;
+}
+
+.list li{
+    cursor: pointer;
 }
 
 @media (max-width:500px )and (min-width:0px){

@@ -3,8 +3,8 @@ import './foter.css'
 
 export default function Foter() {
   return (
-    <div className='foter'>
-      
+    <div >
+      <h1>kkkkkk</h1>
     </div>
   )
 }

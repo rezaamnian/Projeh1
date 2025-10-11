@@ -1,0 +1,55 @@
+.signup{
+border: 2px solid rgb(180, 180, 180);
+height: 500px;
+width: 440px;
+background-color: rgb(17, 98, 72);
+margin: 100px auto;
+border-radius: 12px;
+
+}
+
+.inputbox{
+direction: rtl;
+height: 60px;
+width: 90%;
+margin-top: 17px;
+margin-right: 10px;
+float: right;
+}
+
+.labellogin{
+color: rgb(255, 255, 255);
+display: block;
+margin-right: 5px;
+font-size: 15px;
+}
+
+
+.inputlogin{
+display: block;
+width:90%;
+height: 30px;
+border-radius: 12px;
+
+}
+
+.checkbox{
+    width:16px;
+    height: 16px;
+     display:inline;
+}
+
+.labelcheckbox{
+    display:inline;
+    color: rgb(17, 17, 93);
+    margin-right: 5px;
+}
+
+.buttonsignup{
+    width: 80%;
+    margin: auto;
+    height: 36px;
+    display: block;
+    border-radius: 10px;
+    background-color: rgb(218, 33, 4);
+}

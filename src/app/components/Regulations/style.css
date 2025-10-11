@@ -1,0 +1,152 @@
+
+
+.Laws{
+
+    width:93%;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0px 0px 20px 1px rgb(214, 214, 214);
+    margin: auto;
+     margin-top: 30px;
+     border-radius: 10px;
+    direction: rtl;
+    padding-bottom: 80px;
+}
+
+
+.header-laws{
+
+padding: 18px 6px 18px 6px;
+background-color: rgb(179, 182, 241);
+width: 100%;
+margin: auto;
+box-sizing: border-box;
+text-align: center;
+border-radius: 10px 10px 0px 0px;
+color: rgb(32, 32, 32);
+font-size: 22px;
+
+}
+
+
+.Lawe-box{
+    width: 97%;
+    margin:auto;
+    margin-top: 120px;
+    background-color: rgb(255, 255, 255);
+}
+
+
+
+.h-1{
+ 
+    color: rgb(233, 6, 6);
+    margin-top: 100px;
+    
+}
+
+.q1{
+    font-size: 18px;
+    font-weight: 600;
+    color: rgb(80, 80, 80);
+}
+
+.paragraf-1{
+    color: rgb(80, 80, 80);
+    font-size: 17px;
+    padding-right: 7px;
+    line-height: 34px;
+}
+
+
+
+
+@media (max-width:1000px)and (min-width:500px){
+
+
+.h-1{
+ 
+    margin-top: 80px;
+    font-size: 17px;
+    
+}
+
+.q1{
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.paragraf-1{
+    font-size: 16px;
+    padding-right: 7px;
+    line-height: 34px;
+}
+
+
+.header-laws{
+
+padding: 16px 6px 16px 6px;
+
+font-size: 18px;
+
+}
+
+
+.Laws{
+
+   
+     margin-top: 10px;
+   
+}
+
+.Lawe-box{
+   
+    margin-top: 40px;
+}
+}
+
+
+
+
+@media (max-width:500px)and (min-width:0px){
+
+    .Lawe-box{
+   
+    margin-top: 40px;
+}
+
+.h-1{
+ 
+    margin-top: 80px;
+    font-size: 16px;
+    
+}
+
+.q1{
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.paragraf-1{
+    font-size: 14px;
+    padding-right: 7px;
+    line-height: 34px;
+}
+
+
+.header-laws{
+
+padding: 15px 6px 15px 6px;
+
+font-size: 17px;
+
+}
+
+
+.Laws{
+
+   
+     margin-top: 10px;
+   
+}
+
+}

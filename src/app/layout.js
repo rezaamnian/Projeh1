@@ -1,6 +1,7 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import head from "next/head";
+import { Contexting } from "./components/context/page";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -25,10 +26,11 @@ export default function RootLayout({ children }) {
       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
      </head>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-        
-      >
+        className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
+         <Contexting>
         {children}
+            
+         </Contexting>
       </body>
     </html>
   );

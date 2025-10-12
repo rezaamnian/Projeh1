@@ -348,7 +348,7 @@ height: 350px;
 
 
 .payment{
-width: 270px;
+width: 260px;
 height: 340px;
 }
 
@@ -564,6 +564,7 @@ font-size: 14px;
  width: 94%;
  padding-left: 3px;
  padding-right: 3px;
+ padding-bottom: 50PX;
 }
 
 .shopingBox{
@@ -643,6 +644,7 @@ padding-right: 8px;
    
     margin-top: 20px;
     width: 200px;
+    margin-bottom: 40px;
 
 }
 

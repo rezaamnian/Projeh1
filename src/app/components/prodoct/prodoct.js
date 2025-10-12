@@ -261,6 +261,25 @@ const formatprice=(price)=>{
 }
 
 
+const changeselector=(e)=>{
+  if(e.target.value==="p1"){
+   setshowprodoct(prodoct) 
+  }
+  if(e.target.value==="p2"){
+    newprodoct()
+  }
+
+   if(e.target.value==="p4"){
+    expensive()
+    cheapest
+  }
+  
+  if(e.target.value==="p5"){
+    cheapest()
+  }
+
+}
+
   return (
     <div className='divprodoct' >
       <div className='hederprodoct' id='heder'>
@@ -315,15 +334,18 @@ const formatprice=(price)=>{
     
     <div className='filterprodoct'>
        <div className='filterprodoctmobile'>
+          
            <label className='filterprodoctmobile1'>فیلترها</label>
-       <select className='selectprodoct'>
+
+          
+       <select className='selectprodoct' onChange={(event)=>changeselector(event)}>
         <option value="p1">کلیه ی محصولات</option>
-        <option value="p1">جدیدترین ها</option>
-        <option value="p1">محبوب ترین ها</option>
-        <option value="p1">گران ترین ها</option>
-         <option value="p1">ارزان ترین ها</option>
-         <option value="p1">تخفیف های این هفته</option>
-         <option value="p1">پرفروش ترین ها</option>
+        <option value="p2">جدیدترین ها</option>
+        <option value="p3">محبوب ترین ها</option>
+        <option value="p4">گران ترین ها</option>
+         <option value="p5">ارزان ترین ها</option>
+         <option value="p6">تخفیف های این هفته</option>
+         <option value="p7">پرفروش ترین ها</option>
         
  
        </select>

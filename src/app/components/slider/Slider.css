@@ -141,6 +141,10 @@ position: absolute;
 }
 
 
+.nnk{
+  background-color: aqua;
+}
+
 @media (max-width:800px )and (min-width:0px){
 
 .slider{

@@ -53,13 +53,13 @@ const [right1,setright]=useState(-210);
 
 const showmonolist=()=>{
  setright(0);
- setdisplayvalue('block');
 
 }
 
 const haidemonolist=()=>{
  setright(-210);
-  setdisplayvalue('none');
+
+
 }
 
 
@@ -190,7 +190,7 @@ const {cart,deleteitem,setcart,addtcart}=useContext(createdcontext);
             
         </div>
          
-          <div className='monolist-mobile' style={{right:`${right1}px`,display:{displayvalue}}}>
+          <div className='monolist-mobile' style={{right:`${right1}px`}}>
             <button onClick={haidemonolist}  className='buttotn-monolist-mobile'><i className=' 	fas fa-angle-right'></i></button>
                 <ul className=' monolist-mobile-ul'>
                    <li className='item-ul'  onClick={HandelToHome}>

@@ -494,12 +494,12 @@ margin-bottom: 50px;
 
 .imgforditails{
     
-    width:200px;
-    height:200px;
+    width:93vw;
+    height:93vw;
   
 }
 .information-j{
-   width:99%;
+   width:93vw;
     float:none;
     direction: rtl;
     overflow-wrap: break-word;
@@ -512,7 +512,7 @@ margin-bottom: 50px;
 }
 
 .header-prodoct-mobile{
- width:99%;
+  width:93vw;
   min-height: 40px;
   display: block;
   margin: auto;
@@ -529,7 +529,7 @@ margin-bottom: 50px;
 
 
 .stardiv{
-   width:99%;
+    width:93vw;
     font-size: 17px;
 }
 
@@ -545,7 +545,7 @@ margin-bottom: 50px;
 }
 
 .price7{
- width:99%;
+  width:93vw;
     box-sizing: border-box;
     font-size: 16px;
 }
@@ -562,7 +562,7 @@ margin-bottom: 50px;
 
 
 .availible{
-    width:99%;
+     width:93vw;
      font-size: 16px;
      box-sizing: border-box;
      margin: auto;

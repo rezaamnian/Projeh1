@@ -162,7 +162,7 @@ const formatprice=(price)=>{
                             
                                 }
                                <i className='far fa-thumbs-up  icon-like'></i>
-                               <span className='likenumber'> {100000} </span>
+                               <span className='likenumber'> {10} </span>
                           </div>
 
                           <div className='price7'> 

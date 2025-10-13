@@ -480,12 +480,15 @@ background-color: rgb(255, 255, 255);
 margin: 20px auto;
 border-radius: 10px;
 display: block;
+display: flex;
+justify-content:flex-start;
+align-content:center;
+flex-direction: column;
 }
 
 .imgbox1{
 
 width: 100%;
-display: block;
 margin: auto;
 float: none;
 margin-bottom: 50px;
@@ -493,7 +496,6 @@ margin-bottom: 50px;
 
 .imgforditails{
     
-    display:block;
     width:93vw;
     height: 93vw;
   

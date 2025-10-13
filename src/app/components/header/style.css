@@ -249,7 +249,7 @@ background-color: rgb(255, 43, 1);
 border-radius: 50%;
 font-size: 11px;
 box-sizing: border-box;
-padding-top: 1.5px;
+padding-top:0px;
 color: #ffffff;
 }
 
@@ -265,7 +265,7 @@ position: absolute;
 top:10px;
 right: 26px;
 z-index: 10;
-padding: 1.5px 3px 0px 3px;
+padding: 0px 3px 0px 3px;
 color: #ffffff;
 }
 

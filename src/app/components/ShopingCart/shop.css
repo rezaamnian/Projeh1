@@ -189,6 +189,18 @@ height: 100%;
     margin-left: 10px;
 }
 
+input[type="number"]::-webkit-inner-spin-button, 
+input[type="number"]::-webkit-outer-spin-button { 
+    -webkit-appearance: textfield important; /* از textfield به جای default استفاده کنید */
+    margin: 0 important;
+}
+
+/* برای فایرفاکس */
+input[type="number"] {
+    -moz-appearance: textfield important;
+    appearance: textfield important;
+}
+
 .deleted-item{
     position: absolute;
     bottom: 2px;

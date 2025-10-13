@@ -228,7 +228,7 @@ const formatprice=(price)=>{
                     </div>
 
                                       <div className='buttonbox-mobile'>
-                                              <button className='button1000'  onClick={()=>addtcart(item)} >خرید</button>
+                                              <button className='button1000' onClick={()=>addtcart(datalist)} >خرید</button>
                                        </div>
                                       
                         

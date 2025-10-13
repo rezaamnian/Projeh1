@@ -54,28 +54,3 @@ html{
 
 
 
-/* 1. برای مرورگرهای WebKit (Chrome، Safari، Edge و غیره) */
-input[type="number"]::-webkit-outer-spin-button,
-input[type="number"]::-webkit-inner-spin-button {
-    /* 
-       'revert' یا 'initial' قوی‌ترین راه برای لغو 'appearance: none' در وب‌کیت است.
-       این کار به مرورگر دستور می‌دهد تا استایل پیش‌فرض خود را برای این عنصر اعمال کند.
-    */
-    -webkit-appearance: revert !important; 
-    margin: 0 !important; /* مطمئن می‌شویم margin اضافه شده توسط استایل‌های ری‌ست لغو شود */
-}
-
-/* 2. برای مرورگرهای Mozilla (Firefox) */
-input[type="number"] {
-    /* فایرفاکس این دکمه‌ها را تنها زمانی مخفی می‌کند که appearance به none یا textfield تغییر داده شود.
-       با استفاده از !important مطمئن می‌شویم که هرگونه appearance: none لغو شود.
-       اگر این کد را حذف کنید، ممکن است فایرفاکس به طور خودکار اسپینرها را نشان دهد،
-       اما برای اطمینان بیشتر آن را نگه می‌داریم.
-    */
-    -moz-appearance: textfield !important;
-}
-
-/* 3. برای اطمینان، appearance استاندارد را نیز ریست می‌کنیم (اگرچه کمتر رایج است) */
-input[type="number"] {
-    appearance: textfield !important;
-}

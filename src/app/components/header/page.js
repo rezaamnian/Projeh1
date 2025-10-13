@@ -87,7 +87,10 @@ const {cart,deleteitem,setcart,addtcart}=useContext(createdcontext);
                   
 
                      <div className='shoping-cart' >
-                             <span className={cart.length> 100 ?'number-shopin-cart2' : 'number-shopin-cart1' }>{cart.length}</span>
+                            <div  className={cart.length> 100 ?'number-shopin-cart2' : 'number-shopin-cart1' }>
+                             <span className='spane-number'>{cart.length}</span>
+                                
+                            </div>
                              <svg onClick={Gotoshopingcart} className='shoping-cart-icon' xmlns="http://www.w3.org/2000/svg" viewBox="0 -960  
                              960 960"  fill="#00f"><path d="M286.79-81Q257-81
                               236-102.21t-21-51Q215-183 

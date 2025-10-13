@@ -252,6 +252,9 @@ box-sizing: border-box;
 padding-top:0px;
 color: #ffffff;
 margin-bottom: 2px;
+display: flex;
+justify-content: center;
+align-items: center;
 }
 
 
@@ -269,6 +272,13 @@ z-index: 10;
 padding: 0px 3px 0px 3px;
 color: #ffffff;
 margin-bottom: 2px;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+.spane-number{
+    text-align: center;
 }
 
 

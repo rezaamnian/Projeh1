@@ -106,7 +106,7 @@ const deletedALL=()=>{
                </div>
                 <div className='part10'>
                     <span className='titles1'>:تعداد</span>
-                    <input type="number"  value={item.quantity} min={1} className='input-number-prodoct'  
+                    <input type="number"  value={item.quantity} min={1} className='input-number-prodoct'  max={item.availible}
                     onChange={(e)=>changequantitiy(e.target.value,item)}/>
                </div>
                 <div className='part10'>

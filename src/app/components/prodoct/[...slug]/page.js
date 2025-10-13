@@ -147,8 +147,8 @@ const formatprice=(price)=>{
   return (
     <div>
       <Header/>
-        <div className='ditailediv'>
-        {datalist && ( <div className='imgbox1'>
+        <div className='ditailediv-j'>
+        {datalist && ( <div className='imgbox-j'>
                            <img src={`/prodoct/${datalist.name}`} className='imgforditails'/>
                            <div className='header-prodoct-mobile'>
                                 <h3 className='header-prodoct-mobile1'>
@@ -185,7 +185,7 @@ const formatprice=(price)=>{
 
         }
 
-       {datalist && <div className='information'>
+       {datalist && <div className='information-j'>
                     <h3 className='headerditails'>{datalist.title}</h3>
                      <h3 className='header-ditailes1' >توضیحات:</h3>
                      <ul>

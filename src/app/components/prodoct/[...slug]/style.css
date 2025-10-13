@@ -8,7 +8,7 @@
     margin-top: 10px;
 }
 
-.ditailediv{
+.ditailediv-j{
 width: 90%;
 border: 2px solid rgb(202, 202, 202);
 background-color: rgb(255, 255, 255);
@@ -24,7 +24,7 @@ background-color: rgb(255, 255, 255);
 
     display: none;
 }
-.imgbox1{
+.imgbox-j{
  width: 30%;
 float: left;
 display: flex;
@@ -33,7 +33,7 @@ flex-wrap:wrap;
 align-content: flex-start;
 }
 
-.information{
+.information-j{
     width: 70%;
     float: right;
     direction: rtl;
@@ -214,18 +214,18 @@ display: none;
 
 
 
-.ditailediv{
+.ditailediv-j{
 
 padding-bottom: 70px;
 
 
 }
 
-.imgbox1{
+.imgbox-j{
  width: 40%;
 }
 
-.information{
+.information-j{
     width: 60%;
    
 }
@@ -284,7 +284,7 @@ padding-bottom: 70px;
 
 @media (max-width:600px )and (min-width:450px){
 
-    .ditailediv{
+    .ditailediv-j{
 width: 80%;
 border: 2px solid rgb(202, 202, 202);
 background-color: rgb(255, 255, 255);
@@ -293,7 +293,7 @@ border-radius: 10px;
 display: block;
 }
 
-.imgbox1{
+.imgbox-j{
 
 width: 100%;
 display: block;
@@ -309,7 +309,7 @@ margin-bottom: 50px;
     height: 75vw;
   
 }
-.information{
+.information-j{
    width:75vw;
     float:none;
     direction: rtl;
@@ -473,20 +473,18 @@ margin-bottom: 50px;
 
 @media (max-width:450px )and (min-width:50){
 
-   .ditailediv{
+   .ditailediv-j{
 width:97%;
 border: 2px solid rgb(202, 202, 202);
 background-color: rgb(255, 255, 255);
 margin: 20px auto;
 border-radius: 10px;
-display: block;
 display: flex;
-justify-content:flex-start;
-align-content:center;
+
 flex-direction: column;
 }
 
-.imgbox1{
+.imgbox-j{
 
 width: 100%;
 margin: auto;
@@ -496,12 +494,12 @@ margin-bottom: 50px;
 
 .imgforditails{
     
-    width:93vw;
-    height: 93vw;
+    width:200px;
+    height:200px;
   
 }
-.information{
-   width:93vw;
+.information-j{
+   width:99%;
     float:none;
     direction: rtl;
     overflow-wrap: break-word;
@@ -514,7 +512,7 @@ margin-bottom: 50px;
 }
 
 .header-prodoct-mobile{
- width:93vw;
+ width:99%;
   min-height: 40px;
   display: block;
   margin: auto;
@@ -531,7 +529,7 @@ margin-bottom: 50px;
 
 
 .stardiv{
-     width:93vw;
+   width:99%;
     font-size: 17px;
 }
 
@@ -547,7 +545,7 @@ margin-bottom: 50px;
 }
 
 .price7{
-   width:93vw;
+ width:99%;
     box-sizing: border-box;
     font-size: 16px;
 }
@@ -564,7 +562,7 @@ margin-bottom: 50px;
 
 
 .availible{
-     width:93vw;
+    width:99%;
      font-size: 16px;
      box-sizing: border-box;
      margin: auto;
